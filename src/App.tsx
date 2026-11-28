@@ -199,12 +199,12 @@ export default function App() {
                 </div>
 
                 <p className="mt-6 text-xs sm:text-sm text-slate-500">
-                  Serving residential homes &amp; small businesses · Direct line{' '}
+                  Serving Florence, Oregon &amp; surrounding communities · Direct line{' '}
                   <a
-                    href="tel:+15550192834"
+                    href="tel:+15419994927"
                     className="font-semibold text-slate-700 hover:text-sky-700 tabular-nums"
                   >
-                    (555) 019-2834
+                    541-999-4927
                   </a>
                 </p>
               </div>
@@ -737,7 +737,17 @@ export default function App() {
               IT by Z Solutions LLC
             </p>
             <p className="mt-1 text-sm text-slate-600">
-              Network Repair, Cat6 Cabling Installation, On-Site &amp; Remote Computer Support
+              Florence, Oregon ·{' '}
+              <a href="tel:+15419994927" className="hover:text-sky-700 tabular-nums">
+                541-999-4927
+              </a>{' '}
+              ·{' '}
+              <a
+                href="https://www.itbyzsolutions.com"
+                className="hover:text-sky-700"
+              >
+                www.itbyzsolutions.com
+              </a>
             </p>
             <p className="mt-2 text-xs text-slate-500">
               &copy; {new Date().getFullYear()} IT by Z Solutions LLC. All rights reserved.

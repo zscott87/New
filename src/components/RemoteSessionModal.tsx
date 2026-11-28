@@ -122,7 +122,14 @@ export function RemoteSessionModal({
 
         <ol className="mt-5 space-y-2.5 text-sm text-slate-600 list-decimal pl-5">
           <li>
-            Call <strong className="text-slate-900 tabular-nums">(555) 019-2834</strong> or request a callback below with your 6-digit code.
+            Call{' '}
+            <a
+              href="tel:+15419994927"
+              className="font-semibold text-slate-900 tabular-nums hover:text-sky-700"
+            >
+              541-999-4927
+            </a>{' '}
+            or request a callback below with your 6-digit code.
           </li>
           <li>
             Launch the single-use remote client when prompted by your assigned technician.

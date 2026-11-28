@@ -126,8 +126,8 @@ export function BookingSection({
                   <span>Direct Dispatch Line</span>
                 </div>
                 <p className="mt-1.5 text-base font-medium text-slate-900 tabular-nums">
-                  <a href="tel:+15550192834" className="hover:text-sky-700 transition-colors">
-                    (555) 019-2834
+                  <a href="tel:+15419994927" className="hover:text-sky-700 transition-colors">
+                    541-999-4927
                   </a>
                 </p>
                 <p className="mt-0.5 text-sm text-slate-600">
@@ -138,9 +138,17 @@ export function BookingSection({
               <div className="border-t border-slate-200 pt-5">
                 <div className="flex items-center gap-2.5 text-sm font-semibold text-slate-900">
                   <Mail className="h-4 w-4 text-sky-700 shrink-0" />
-                  <span>Support &amp; Floorplans</span>
+                  <span>Website &amp; Support Email</span>
                 </div>
                 <p className="mt-1.5 text-base font-medium text-slate-900">
+                  <a
+                    href="https://www.itbyzsolutions.com"
+                    className="hover:text-sky-700 transition-colors"
+                  >
+                    www.itbyzsolutions.com
+                  </a>
+                </p>
+                <p className="mt-1 text-sm text-slate-700">
                   <a
                     href="mailto:support@itbyzsolutions.com"
                     className="hover:text-sky-700 transition-colors"
@@ -156,10 +164,13 @@ export function BookingSection({
               <div className="border-t border-slate-200 pt-5">
                 <div className="flex items-center gap-2.5 text-sm font-semibold text-slate-900">
                   <MapPin className="h-4 w-4 text-sky-700 shrink-0" />
-                  <span>Coverage Area</span>
+                  <span>Location &amp; Service Area</span>
                 </div>
-                <p className="mt-1.5 text-sm text-slate-700 leading-relaxed">
-                  On-site residential and commercial dispatch across the Greater Metro area. Encrypted remote computer &amp; router support available nationwide.
+                <p className="mt-1.5 text-base font-medium text-slate-900">
+                  Florence, Oregon
+                </p>
+                <p className="mt-1 text-sm text-slate-700 leading-relaxed">
+                  On-site residential and commercial dispatch in Florence, Oregon and surrounding coastal communities. Encrypted remote computer &amp; router support available nationwide.
                 </p>
               </div>
             </div>
@@ -230,7 +241,7 @@ export function BookingSection({
                       type="tel"
                       value={form.phone}
                       onChange={(e) => setForm({ ...form, phone: e.target.value })}
-                      placeholder="(555) 234-5678"
+                      placeholder="541-555-0199"
                       className="w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-900 placeholder:text-slate-400 focus:border-sky-600 focus:outline-none focus:ring-2 focus:ring-sky-600/20"
                     />
                     {errors.phone && (
