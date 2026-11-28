@@ -1,0 +1,6 @@
+{
+  "name": "IT by Z Solutions LLC",
+  "description": "Network repair, structured Cat6 cabling installation, and fast on-site or remote computer support for homes and small businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
